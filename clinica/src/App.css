@@ -1,0 +1,43 @@
+.contenedor{
+  text-align: left;
+  justify-content: space-between;
+  background-color: black;
+  color: blue;
+
+}
+
+.contenedor-clinica{
+  color:blue;
+background-color:black;
+justify-content: start;
+font: size 60px; 
+
+
+ 
+
+}
+.tamaño-letra{
+  font-size:40px;
+  
+}
+.lista-items{
+  
+  display: flex;
+  gap: 30px; 
+  padding-left: 40px;
+}
+.paciente{
+  text-align: left;
+}
+.Clinicas{
+  text-align: left;
+}
+.medico{
+  text-align: left;
+  columns: unset;
+
+}
+.body{
+  background-color: black;
+  color: blue;
+}
