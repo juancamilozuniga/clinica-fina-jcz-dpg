@@ -3,6 +3,7 @@
   justify-content: space-between;
   background-color: black;
   color: blue;
+align-items: flex-end;
 
 }
 
@@ -10,24 +11,30 @@
   color:blue;
 background-color:black;
 justify-content: start;
-font: size 60px; 
+font: size 70px; 
 
 
- 
 
 }
 .tamaño-letra{
-  font-size:40px;
+  font-size:px;
   
 }
 .lista-items{
   
   display: flex;
   gap: 30px; 
-  padding-left: 40px;
+  padding-left: 35px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-decoration-style: none;
 }
 .paciente{
   text-align: left;
+  
+  flex-direction: column;
+  
 }
 .Clinicas{
   text-align: left;
